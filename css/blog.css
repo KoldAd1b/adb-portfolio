@@ -29,8 +29,7 @@
   color: var(--borahae);
 }
 
-.entry p,
-.entry time {
+.entry p {
   color: var(--muted);
   font-size: 0.95rem;
 }

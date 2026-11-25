@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -49,9 +50,13 @@
     </svg>
     <header class="site-nav">
       <a class="site-brand" href="/">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="currentColor" aria-hidden="true">
-          <path d="M25 500.205C25 633.944 205.38 742.342 427.916 742.342V598.989C278.924 598.989 158.162 526.396 158.162 436.851C158.162 347.307 278.924 274.713 427.916 274.713V258C205.414 258 25 366.432 25 500.137V500.205Z" />
-          <path d="M572.084 258.068V274.781C721.076 274.781 841.839 347.375 841.839 436.919C841.839 526.464 721.076 599.057 572.084 599.057V742.41C794.586 742.41 975 633.978 975 500.273C975 366.568 794.62 258.136 572.084 258.136V258.068Z" />
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round">
+            <rect x="21" y="21" width="58" height="58" />
+            <rect x="21" y="21" width="58" height="58" transform="rotate(45 50 50)" />
+          </g>
+          <circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="76 24" transform="rotate(-30 50 50)" />
+          <circle cx="50" cy="50" r="7.5" style="fill: var(--borahae)" />
         </svg>
         Ahnaf Adib
       </a>
@@ -138,7 +143,7 @@
             closed: an isotropic Gaussian \( \mathcal{N}(0, I) \). Skip the
             head-on attack on \(
             p_{\text{data}} \), build a <em>bridge</em> from it to that Gaussian,
-            and learn to walk the bridge backward. I consider that the whole trick, and I write it out in equations below.
+            and learn to walk the bridge backward. To me that is the main idea, and I write it out in equations below.
           </p>
 
           <p>
@@ -209,7 +214,7 @@
           </p>
 
           <p>
-            Researchers organized the entire field around one catch. The conditional is a Gaussian, but the marginal \( p_t(x) \) is
+            Most of diffusion modeling is built around the fact that the marginal is not Gaussian. The conditional is a Gaussian, but the marginal \( p_t(x) \) is
             that mixture over <em>every</em> data point at once:
           </p>
 
@@ -323,7 +328,7 @@
             density, track its log-gradient \( \nabla \log
             p_t(x) \), a field pointing in the direction of steepest increase in density. Write any density as \( p_t(x) = \tilde p_t(x) / Z_t \), an
             unnormalized part over a constant. Take the
-            log-gradient (PPO people will know this one):
+            log-gradient (people who train energy-based models will know this one):
           </p>
 
           <div class="blog-eq">\[ \nabla_x \log p_t(x) = \nabla_x \log \tilde p_t(x) - \underbrace{\nabla_x \log
@@ -343,7 +348,7 @@
             -\frac{\varepsilon}{\sigma_t}, \]</div>
 
           <p>
-            using \( x = \alpha_t x_0 + \sigma_t \varepsilon \). The right-hand side shows the conditional score is the noise you added, rescaled. Point along \( -\varepsilon
+            using \( x = \alpha_t x_0 + \sigma_t \varepsilon \). The right-hand side shows that the conditional score is the noise you added, rescaled. Point along \( -\varepsilon
             \) and you point straight back at the clean sample. I read the score as a denoiser. The marginal score is again a
             posterior average, and you take it by regression instead of
             integration:
@@ -406,7 +411,7 @@
             \nabla^2 p_t(x). \]</div>
 
           <p>
-            Anderson (1982) proved that the time-reversal of that forward SDE is itself an SDE,
+            Anderson proved that the time-reversal of that forward SDE is itself an SDE,
           </p>
 
           <div class="blog-eq">\[ dx = \big[\, f(x, t) - g(t)^2\, \nabla_x \log p_t(x) \,\big]\, dt + g(t)\, d\bar W, \]
@@ -459,11 +464,10 @@
             You close the loop between the views right there, and I cannot get over
             how tidy that loop is. Set it beside the reverse SDE
             drift \( f - g^2 \nabla \log p_t \): you have the same ingredients,
-            with the score's coefficient halved. You pay for determinism with that
-            one factor of two and nothing else. The SDE has twice the score coefficient because its extra score term offsets the noise added at each step. The ODE adds no noise, so half the coefficient is enough.
+            with the score's coefficient halved. The SDE has twice the score coefficient because its extra score term offsets the noise added at each step. The ODE adds no noise, so half the coefficient is enough.
           </p>
 
-          <p>Strip the randomness and you buy three things worth the trouble:</p>
+          <p>Strip the randomness and you get three things:</p>
 
           <ul>
             <li>
@@ -511,8 +515,8 @@
           </p>
 
           <p>
-            Schrödinger stayed fascinated with particles. In another article I will explore his bridges (Schrödinger
-            Bridges).
+            Schrödinger stayed fascinated with particles. In another article I
+            will explore his bridges (Schrödinger bridges).
           </p>
         </div>
       </div>

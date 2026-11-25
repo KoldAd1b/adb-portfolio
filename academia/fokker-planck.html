@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -49,9 +50,13 @@
     </svg>
     <header class="site-nav">
       <a class="site-brand" href="/">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="currentColor" aria-hidden="true">
-          <path d="M25 500.205C25 633.944 205.38 742.342 427.916 742.342V598.989C278.924 598.989 158.162 526.396 158.162 436.851C158.162 347.307 278.924 274.713 427.916 274.713V258C205.414 258 25 366.432 25 500.137V500.205Z" />
-          <path d="M572.084 258.068V274.781C721.076 274.781 841.839 347.375 841.839 436.919C841.839 526.464 721.076 599.057 572.084 599.057V742.41C794.586 742.41 975 633.978 975 500.273C975 366.568 794.62 258.136 572.084 258.136V258.068Z" />
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round">
+            <rect x="21" y="21" width="58" height="58" />
+            <rect x="21" y="21" width="58" height="58" transform="rotate(45 50 50)" />
+          </g>
+          <circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="76 24" transform="rotate(-30 50 50)" />
+          <circle cx="50" cy="50" r="7.5" style="fill: var(--borahae)" />
         </svg>
         Ahnaf Adib
       </a>
@@ -268,8 +273,9 @@
 
           <p>
             I slipped an assumption into both steps: the density and its
-            gradient decay at infinity, so the boundary terms vanish. That
-            holds for any distribution worth the name. Put the two together
+            gradient decay at infinity, so the boundary terms vanish. Densities
+            with Gaussian tails, like the noised data distributions in a
+            diffusion model, satisfy it. Put the two together
             and the whole right-hand side is a single integral with every derivative acting on \( p_t \):
           </p>
 
@@ -302,7 +308,7 @@
             </p>
           </blockquote>
 
-          <h2>Interpreting the equation</h2>
+          <h2>Transport and diffusion</h2>
 
           <p>
             Read the two terms. The first, \( -\operatorname{div}(p_t u_t) \), is
@@ -310,9 +316,7 @@
             mass around, the same continuity equation you write for a flowing
             fluid. The second, \( \tfrac{\sigma_t^2}{2} \Delta p_t \), is <strong>diffusion</strong>: the
             Laplacian, which comes from Brownian roughness, smooths and
-            spreads the density, flattening peaks and filling valleys. Density
-            change is transport by drift plus diffusion by noise, and you now
-            know where each half came from.
+            spreads the density, flattening peaks and filling valleys.
           </p>
 
           <p>

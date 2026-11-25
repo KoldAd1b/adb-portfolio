@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -30,9 +31,13 @@
     </svg>
     <header class="site-nav">
       <a class="site-brand" href="/">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="currentColor" aria-hidden="true">
-          <path d="M25 500.205C25 633.944 205.38 742.342 427.916 742.342V598.989C278.924 598.989 158.162 526.396 158.162 436.851C158.162 347.307 278.924 274.713 427.916 274.713V258C205.414 258 25 366.432 25 500.137V500.205Z" />
-          <path d="M572.084 258.068V274.781C721.076 274.781 841.839 347.375 841.839 436.919C841.839 526.464 721.076 599.057 572.084 599.057V742.41C794.586 742.41 975 633.978 975 500.273C975 366.568 794.62 258.136 572.084 258.136V258.068Z" />
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round">
+            <rect x="21" y="21" width="58" height="58" />
+            <rect x="21" y="21" width="58" height="58" transform="rotate(45 50 50)" />
+          </g>
+          <circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="76 24" transform="rotate(-30 50 50)" />
+          <circle cx="50" cy="50" r="7.5" style="fill: var(--borahae)" />
         </svg>
         Ahnaf Adib
       </a>
@@ -53,7 +58,7 @@
         </header>
         <section class="paper-abstract">
           <h2>Abstract</h2>
-          <p>The 12 papers I've worked on, by topic. A + opens a summary and links.</p>
+          <p>The 12 papers I've worked on, by topic. A + opens a summary and links. PDFs are available on <a href="mailto:ahnafadib7546@gmail.com?subject=PDF%20request">request</a>.</p>
         </section>
         <div id="papers" class="paper-list">
           <section>
@@ -91,7 +96,7 @@
                   <summary><span class="paper-authors"><strong>A. Adib</strong>, S. Ahmed, L. Khan.</span> <h3>Decomposition-Invariant Entitlement: Fair Scheduling for Agentic LLM Programs.</h3> <span class="paper-meta"><cite>NeurIPS 2026 AgenticOS Workshop.</cite></span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">One task can be split into many LLM calls, in any structure. Longest-path accounting counts far less service for a fan-out program than for a sequential program with the same work. Program-VTC adds each call's service to one counter per program and schedules by program, so a program's share of service stays nearly the same for any split, with a small throughput cost.</p>
-                    <p class="paper-links"><a href="/lab/entitlement">Read more</a></p>
+                    <p class="paper-links"><a href="/lab/entitlement">Read more</a> <a href="https://neurips.cc/virtual/2026/166793">NeurIPS page</a></p>
                   </div>
                 </details>
               </li>
@@ -114,13 +119,13 @@
                   <summary><span class="paper-authors">S. Ahmed, <strong>A. Adib</strong>, P. K. Saha, L. Khan.</span> <h3>What Do Expert Interventions Measure in Mixture-of-Experts Models?</h3> <span class="paper-meta"><cite>NeurIPS 2026 Interpretability as a Science Workshop.</cite></span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">Researchers switch off or rescale whole experts to explain a prediction from a mixture-of-experts model. We compared that with editing a few neurons selected by their direct effect on the predicted token. Removing those neurons lowered the target's probability more than removing whole experts, which could raise it. Amplifying them raised low-probability targets and had little or negative effect on targets that already had high probability.</p>
-                    <p class="paper-links"><a href="/lab/expert-interventions">Read more</a></p>
+                    <p class="paper-links"><a href="/lab/expert-interventions">Read more</a> <a href="https://neurips.cc/virtual/2026/166012">NeurIPS page</a></p>
                   </div>
                 </details>
               </li>
               <li>
                 <details class="paper" name="paper">
-                  <summary><span class="paper-authors">P. K. Saha, S. Ahmed, M. S. Zaoad, <strong>A. Adib</strong>, L. Khan.</span> <h3>Reading Where Distillation Writes: Interpretability-Derived Adapter Placement for Knowledge Distillation.</h3> <span class="paper-meta"><cite>EACL.</cite></span></summary>
+                  <summary><span class="paper-authors">P. K. Saha, S. Ahmed, M. S. Zaoad, <strong>A. Adib</strong>, L. Khan.</span> <h3>Reading Where Distillation Writes: Interpretability-Derived Adapter Placement for Knowledge Distillation.</h3> <span class="paper-meta"><cite>EACL.</cite> Accepted.</span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">Adapters for parameter-efficient distillation usually keep a placement inherited from fine-tuning. We ran full distillation on one model pair and measured where the change in weights mattered: which matrix, what rank and which blocks. The resulting adapter trained one low-rank matrix per block, with about one eighth of the usual parameters, and scored close to the full adapter on most settings we tested.</p>
                     <p class="paper-links"><a href="/lab/distillation">Read more</a></p>
@@ -146,7 +151,7 @@
                   <summary><span class="paper-authors"><strong>A. Adib</strong>, S. Ahmed, L. Khan.</span> <h3>The Unseen-Mode Problem: Certifying Coverage Failures in Molecular Generators.</h3> <span class="paper-meta"><cite>NeurIPS 2026 SIMBIOCHEM Workshop.</cite></span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">A Boltzmann generator can score well on overlap with a reference and still have almost no samples in a state with a large share of the population. We built an exact lower confidence bound on the probability missing from a basin against a fixed reference, and we found these gaps in released generators of several kinds. We also proved that target mass in a basin cannot be detected from samples if no samples fall in that basin.</p>
-                    <p class="paper-links"><a href="/lab/unseen-mode">Read more</a></p>
+                    <p class="paper-links"><a href="/lab/unseen-mode">Read more</a> <a href="https://neurips.cc/virtual/2026/167087">NeurIPS page</a></p>
                   </div>
                 </details>
               </li>
@@ -166,16 +171,16 @@
             <ol>
               <li>
                 <details class="paper" name="paper">
-                  <summary><span class="paper-authors">A. Alshammari, A. Alahmari, A. Alaboud, J. A. Harthi, K. A. S. Alzahrani, <strong>A. Adib</strong>, P. T. Brandt, J. Osorio, V. D’Orazio, L. Khan.</span> <h3>Quanta: A Fine-Grained Dataset and Benchmark for Arabic Machine-Translation Error Analysis.</h3> <span class="paper-meta"><cite>SIGARAB.</cite></span></summary>
+                  <summary><span class="paper-authors">A. Alshammari, A. Alahmari, A. Alaboud, J. A. Harthi, K. A. S. Alzahrani, <strong>A. Adib</strong>, P. T. Brandt, J. Osorio, V. D’Orazio, L. Khan.</span> <h3>Quanta: A Fine-Grained Dataset and Benchmark for Arabic Machine-Translation Error Analysis.</h3> <span class="paper-meta"><cite>ArabicNLP 2026.</cite> Accepted.</span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">Standard metrics produce one score for a machine translation, with no information on the type of error. For English to Arabic, we built a dataset of translation errors with a new hierarchy of error types, and a classifier for those types. The code and data are public.</p>
-                    <p class="paper-links"><a href="/lab/quanta">Read more</a> <a href="https://github.com/AALight/Quanta-Mizan">Code</a></p>
+                    <p class="paper-links"><a href="/lab/quanta">Read more</a> <a href="https://aclanthology.org/2026.arabicnlp-main.32/">Paper</a> <a href="https://github.com/AALight/Quanta-Mizan">Code</a></p>
                   </div>
                 </details>
               </li>
               <li>
                 <details class="paper" name="paper">
-                  <summary><span class="paper-authors"><strong>A. Adib</strong>, N. Chakma, A. L. Ruano, P. F. da Silva, M. H. Bukhari, S. Chakma, A. Soltani, M. A. Islam, U. Haque.</span> <h3>When Growing Food Is No Longer Enough: A Study of Indigenous Food Security in Bangladesh.</h3> <span class="paper-meta"><cite>Agriculture &amp; Food Security.</cite></span></summary>
+                  <summary><span class="paper-authors"><strong>A. Adib</strong>, N. Chakma, A. L. Ruano, P. F. da Silva, M. H. Bukhari, S. Chakma, A. Soltani, M. A. Islam, U. Haque.</span> <h3>When Growing Food Is No Longer Enough: A Study of Indigenous Food Security in Bangladesh.</h3> <span class="paper-meta"><cite>Agriculture &amp; Food Security.</cite> Accepted.</span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">We ran focus groups with Indigenous communities of Bangladesh's Chittagong Hill Tracts. Participants told us their land had worn out, so they grow less of their food and buy more with cash-crop income. In seasonal crises, families sell what they own or borrow at high cost, and women carry more of the burden. We argued that food security depends on access to food as well as production.</p>
                     <p class="paper-links"><a href="/lab/agriculture">Read more</a></p>
@@ -186,7 +191,7 @@
           </section>
         </div>
         <footer class="sheet-foot">
-          <p id="gpa" class="footnote"><sup>1</sup> 3.93 GPA. It not being a 4 haunts me.</p>
+          <p id="gpa" class="footnote"><sup>1</sup> 3.93 GPA.</p>
         </footer>
       </article>
     </main>
