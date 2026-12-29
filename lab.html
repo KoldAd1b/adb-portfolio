@@ -58,7 +58,7 @@
         </header>
         <section class="paper-abstract">
           <h2>Abstract</h2>
-          <p>The 12 papers I've worked on, by topic. A + opens a summary and links. PDFs are available on <a href="mailto:ahnafadib7546@gmail.com?subject=PDF%20request">request</a>.</p>
+          <p>The 13 papers I've worked on, by topic. A + opens a summary and links.</p>
         </section>
         <div id="papers" class="paper-list">
           <section>
@@ -102,10 +102,10 @@
               </li>
               <li>
                 <details class="paper" name="paper">
-                  <summary><span class="paper-authors">S. Ahmed, P. K. Saha, <strong>A. Adib</strong>, M. S. Zaoad, L. Khan, P. Ranade.</span> <h3>Let it Settle: Allocating Test-Time Compute in Looped Language Models.</h3> <span class="paper-meta"><cite>ICLR 2027.</cite> <span class="pending">Under review.</span></span></summary>
+                  <summary><span class="paper-authors">S. Ahmed, P. K. Saha, <strong>A. Adib</strong>, M. S. Zaoad, L. Khan, P. Ranade.</span> <h3>Let it Settle: Allocating Test-Time Compute in Looped Language Models.</h3> <span class="paper-meta"><cite>ICLR 2027.</cite> Accepted.</span></summary>
                   <div class="paper-body">
                     <p class="paper-summary">In a looped language model, compute can go to more loops or to longer reasoning. Each extra loop raises the cost of processing the prompt and of generating each token. With SETTLE, we measured the loop at which answers stop changing, then used a small labelled set to choose both settings under a compute budget. The best setting differs across models and tasks, and most of the accuracy gain comes from choosing per task instead of per prompt.</p>
-                    <p class="paper-links"><a href="/lab/let-it-settle">Read more</a></p>
+                    <p class="paper-links"><a href="/lab/let-it-settle">Read more</a> <a href="https://openreview.net/forum?id=gPGnc81k3P">OpenReview</a></p>
                   </div>
                 </details>
               </li>
@@ -134,10 +134,10 @@
               </li>
               <li>
                 <details class="paper" name="paper">
-                  <summary><span class="paper-authors"><strong>A. Adib</strong>, S. Ahmed, P. K. Saha, L. Khan.</span> <h3>Reliability-Gated Transport Tests for Mechanistic Interventions in Diffusion Models.</h3> <span class="paper-meta"><cite>AAAI 2027.</cite> <span class="pending">Under review.</span></span></summary>
+                  <summary><span class="paper-authors">S. Ahmed, <strong>A. Adib</strong>, P. K. Saha, M. S. Zaoad, L. Khan.</span> <h3>Activation Steering in Looped Language Models.</h3> <span class="paper-meta"><cite>NAACL 2027.</cite> <span class="pending">Under review.</span></span></summary>
                   <div class="paper-body">
-                    <p class="paper-summary">An edit that changes images on one set of prompts might change images in general, or might fail on new prompts. We compared each edit with a random edit of the same size, on prompts, seeds and objects we did not use to find it. We first checked that the measurement was stable enough to trust. If it wasn't, we gave no verdict.</p>
-                    <p class="paper-links"><a href="/lab/reliability-gated-transport">Read more</a></p>
+                    <p class="paper-summary">Researchers can change a language model's answer by editing its internal states. A looped model applies the same layers several times per token, so an edit also needs a loop, and a later loop can erase it. On the Ouro models, we found that an early edit at the last token was lost on nearly every task, while the same kind of edit at the tokens holding the key fact or number changed the answer. We turned this into a rule: edit a token before its last read, or edit the last token once the answer has formed.</p>
+                    <p class="paper-links"><a href="/lab/activation-steering">Read more</a></p>
                   </div>
                 </details>
               </li>
@@ -161,6 +161,15 @@
                   <div class="paper-body">
                     <p class="paper-summary">Latent world models are used for planning through a search over action sequences, and that search is the largest part of planning time. We compared it with scoring one batch of candidates and keeping the best. Search improved results on object manipulation and arm reaching. On point navigation with replanning, the one-batch method was close to search.</p>
                     <p class="paper-links"><a href="/lab/world-model-search">Read more</a></p>
+                  </div>
+                </details>
+              </li>
+              <li>
+                <details class="paper" name="paper">
+                  <summary><span class="paper-authors">S. S. Kushwaha, P. M. Sojitra, <strong>A. Adib</strong>, W. Pian, H. Singh, Z. Cui, J. Li, S. K. Maharana, L. Xie, S. Deng, K. Wang, L. Khan, W. Xiong, Y. Tian.</span> <h3>GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation.</h3> <span class="paper-meta"><cite>CVPR 2027.</cite> <span class="pending">Under review.</span></span></summary>
+                  <div class="paper-body">
+                    <p class="paper-summary">To train a model that generates video and sound, we need clips where the sound comes from something on screen, and large open collections of these are scarce. We built a dataset of about 1.5 million clips from online videos, each with a caption for both picture and sound. We used open-source models to check the sound, then the picture, then whether the two match. Models we trained on it scored better on quality than the earlier models we compared, for audio from video, video from audio, and both from text.</p>
+                    <p class="paper-links"><a href="/lab/genav">Read more</a> <a href="https://arxiv.org/abs/2611.36699">arXiv</a> <a href="https://sakshamsingh1.github.io/genav_webpage/">Project page</a></p>
                   </div>
                 </details>
               </li>
@@ -198,7 +207,7 @@
 
     <footer class="site-footer">
       <ul>
-        <li><a href="mailto:ahnafadib7546@gmail.com">Email</a></li>
+        <li><a href="mailto:ahnaf.adib@utdallas.edu">Email</a></li>
         <li><a href="https://github.com/KoldAd1b">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/ahnaf-adib369/">LinkedIn</a></li>
       </ul>

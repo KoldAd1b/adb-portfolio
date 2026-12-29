@@ -35,8 +35,12 @@
       "destination": "/lab/expert-interventions.html"
     },
     {
-      "source": "/lab/reliability-gated-transport",
-      "destination": "/lab/reliability-gated-transport.html"
+      "source": "/lab/activation-steering",
+      "destination": "/lab/activation-steering.html"
+    },
+    {
+      "source": "/lab/genav",
+      "destination": "/lab/genav.html"
     },
     {
       "source": "/lab/unseen-mode",
